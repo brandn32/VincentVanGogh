@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b132b; 
+    color: white;
+    font: normal 1rem Arial, sans-serif;
+    font-family: 'Eagle Lake', cursive;
+    padding-top: 20px;
+}
+
+main {
+    width: 1200px;
+    margin: auto;
+    max-width: 95%; 
+}
+
+header {
+    width: 100%;
+    height: 80px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(20, 30, 48, 0.9);
+    padding: 0 30px;
+    border-radius: 10px;
+    z-index: 2000;
+}
+
+#Historia_header h1 {
+    font-size: 2.2em;
+    color: #f5c400; 
+}
+
+#barra_m ul {
+    list-style: none;
+}
+
+#barra_m ul li {
+    display: inline-block;
+    position: relative;
+    margin-left: 30px;
+}
+
+#barra_m ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: color 0.3s ease;
+}
+
+#barra_m ul li.current a,
+#barra_m ul li a:hover {
+    color: #f5c400;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #1c2541;
+    min-width: 220px;
+    border-radius: 5px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.5);
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+/* Animacion para que el menu entre suavecito xd mas que todo es para la parte de obras*/
+.dropdown:hover .submenu {
+    display: block;
+    animation: aparecer_suave 0.5s ease;
+}
+
+.submenu li {
+    display: block !important;
+    margin: 0 !important;
+}
+
+.submenu li a {
+    padding: 10px 20px;
+    display: block;
+}
+
+.submenu li a:hover {
+    background: rgba(245, 196, 0, 0.2);
+}
+
+@keyframes aparecer_suave {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Fin de la animacion bien pro*/
+
+#img_grande {
+    width: 100%;
+    height: 400px;
+    object-fit: contain; 
+    background-color: transparent;
+    border-radius: 10px;
+    display: block;
+}
+
+.img-pintura {
+    width: 100%;
+    height: 250px; 
+    border-radius: 10px 15px;
+    transition: transform 0.8s;
+    opacity: 0.5;
+}
+
+.img-pintura:hover {
+    transform: scale(1.02);
+    opacity: 1;
+}
+
+.Contenido_gris {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(245, 196, 0, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+    width: 31%; 
+    float: left;
+    margin: 1%;
+    min-height: 520px; 
+    /* Desplazamiento de las tarjetas hacia arriba */
+    transition: transform 0.5s ease, box-shadow 0.3s ease; 
+}
+
+/*Desplazamiento cuando el cursor no esta en la caja */
+.Contenido_gris:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6), 0 0 15px rgba(245, 196, 0, 0.1);
+}
+
+.Contenido_gris h3 {
+    color: #f5c400;
+    margin-bottom: 10px;
+}
+
+.Contenido_gris p {
+    color: #DDD;
+    font-size: 1.1em;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6em;
+}
+
+.mas a, .btn-pdf {
+    display: inline-block;
+    font: bold 1rem Arial, sans-serif;
+    padding: 10px 20px;
+    background-color: #f5c400;
+    color: #0b132b;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.mas a:hover, .btn-pdf:hover {
+    background-color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(245, 196, 0, 0.4);
+}
+
+/*Modal o el cuadro pedorro pero pro*/
+.modal-container {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.85); 
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s;
+}
+
+.modal-container:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background: #111a2d;
+    border: 0.8px solid #f5c400;
+    padding: 40px;
+    width: 600px;
+    max-width: 90%;
+    border-radius: 12px;
+    position: relative;
+    color: white;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 30px rgba(245, 196, 0, 0.2); 
+    max-height: 90vh;
+    overflow-y: auto;
+    /*La fucking animacion pro para el modal */
+    transform: translateY(-30px) scale(0.95);
+    opacity: 0;
+    transition: transform 0.4s cubic-bezier(0.18, 0.89, 0.32, 1.28), opacity 0.4s ease-out;
+}
+
+/*Posicion del modal */
+.modal-container:target .modal-content {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px; right: 20px;
+    font-size: 35px;
+    color: #f5c400;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.close-modal:hover {
+    color: red;
+    transform: scale(1.1);
+}
+
+/* Para que la imagen dentro del modal se acomode bien pro*/
+.img-modal {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+footer {
+    clear: both;
+    margin-top: 40px;
+    background: #050914;
+    height: 60px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#footer {
+    padding-top: 20px;
+    font-weight: bold;
+    color: #888;
+}

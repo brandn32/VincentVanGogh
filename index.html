@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estiloImg.css">
+    <title>Pinturas de Van Gogh</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="modal-historia" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>Vincent Van Gogh - Historia</h2>
+            <hr><br>
+            <p>Cada vez más decepcionado de su trabajo y presa de un profundo misticismo, emprendió un estudio febril y
+                exhaustivo de la Biblia que le impulsó a tomar la decisión de hacerse predicador evangelista.
+                Desengañado una vez más, decidió hacerse pintor con la misma tenacidad que antes había puesto en su
+                misión. Su hermano Theo fue su gran apoyo incondicional, comprensivo y generoso, quien cubría sus
+                necesidades económicas y escuchaba sus confidencias.</p>
+            <br>
+            <a href="https://www.cristoraul.org/SPANISH/sala-de-lectura/BIBLIOTECATERCERMILENIO/BIOGRAFIAS/VanGogh.pdf"
+                target="_blank" class="btn-pdf">Ver PDF Completo</a>
+        </div>
+    </div>
+
+    <div id="modal-moon" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>La Noche Estrellada</h2>
+            <hr><br>
+            <img class="img-modal" src="img/moon.jpg">
+            <p>Pintada en 1889, es la obra más famosa de Van Gogh. La creó de memoria en el asilo de
+                Saint-Paul-de-Mausole. Representa la vista desde su ventana justo antes del amanecer. Sus cielos
+                arremolinados transmiten una energía única, y el ciprés oscuro conecta la tierra con el cielo en una
+                danza visual inolvidable.</p>
+        </div>
+    </div>
+
+    <div id="modal-girasoles" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>Girasoles</h2>
+            <hr><br>
+            <img class="img-modal" src="img/girasoles.jpg">
+            <p>Esta serie fue pintada en Arlés en 1888 para decorar la habitación de su amigo Paul Gauguin. Para
+                Vincent, el color amarillo era un símbolo de felicidad absoluta. Estas flores no son solo plantas, sino
+                que representan la gratitud, la amistad y la calidez del sol provenzal.</p>
+        </div>
+    </div>
+
+    <div id="modal-cuarto" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>Dormitorio en Arlés</h2>
+            <hr><br>
+            <img class="img-modal" src="img/cuarto.jpg">
+            <p>Representa su cuarto en la "Casa Amarilla". Van Gogh usó colores planos y vibrantes para evocar una
+                sensación de descanso y tranquilidad. Aunque la perspectiva parece algo inestable, su intención era
+                mostrar un refugio de orden y paz en medio de su caótica vida profesional.</p>
+        </div>
+    </div>
+
+    <div id="modal-cafe" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>Terraza del Café por la Noche</h2>
+            <hr><br>
+            <img class="img-modal" src="img/cafe.jpg">
+            <p>Ubicado en la Place du Forum en Arlés, este cuadro es famoso porque Vincent logró pintar la noche sin
+                usar color negro. En su lugar, utilizó azules intensos y violetas que contrastan con el amarillo
+                brillante de las lámparas de gas, creando una atmósfera mágica y acogedora.</p>
+        </div>
+    </div>
+
+    <div id="modal-autoretrato" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>Autorretrato con la Oreja Vendada</h2>
+            <hr><br>
+            <img class="img-modal" src="img/VanGoghVendado.jpg">
+            <p>Pintado tras su famosa crisis de 1889. A pesar de su estado físico y mental, se retrató a sí mismo en su
+                estudio con una mirada llena de determinación. Es un testimonio visual de su resiliencia y de cómo el
+                arte fue su principal herramienta para sanar y seguir adelante.</p>
+        </div>
+    </div>
+
+    <div id="modal-almendro" class="modal-container">
+        <div class="modal-content">
+            <a href="#cerrar" class="close-modal">&times;</a>
+            <h2>Almendro en Flor</h2>
+            <hr><br>
+            <img class="img-modal" src="img/almendro.jpg">
+            <p>Este fue un regalo para su hermano Theo por el nacimiento de su hijo. Al ser el almendro uno de los
+                primeros árboles en florecer, la obra simboliza el despertar, la nueva vida y la esperanza. Es una de
+                las pinturas más serenas y delicadas de toda su carrera.</p>
+        </div>
+    </div>
+
+    <main>
+        <header>
+            <div id="Historia_header">
+                <h1>Pinturas de Van Gogh</h1>
+            </div>
+            <nav id="barra_m">
+                <ul id="menu">
+                    <li class="current"><a href="#">Inicio</a></li>
+                    <li><a href="Vincent.html">Datos</a></li>
+                    <li class="dropdown">
+                        <a href="#Pinturas">Obras &#9662;</a>
+                        <ul class="submenu">
+                            <li><a href="#obra-moon">Noche Estrellada</a></li>
+                            <li><a href="#obra-girasoles">Girasoles</a></li>
+                            <li><a href="#obra-cuarto">Dormitorio</a></li>
+                            <li><a href="#obra-cafe">Terraza</a></li>
+                            <li><a href="#obra-autoretrato">Autorretrato</a></li>
+                            <li><a href="#obra-almendro">Almendro en Flor</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#modal-historia">Historia</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="contenido">
+            <article class="Contenido_gris" style="width: 100%; float: none; min-height: auto;">
+                <h3>Vincent Van Gogh</h3>
+                <p>Vincent Willem van Gogh nació en Groot-Zundert. A los dieciséis años comenzó su camino en el arte
+                    trabajando en galerías en Londres y París, marcando el inicio de una de las trayectorias más
+                    influyentes de la historia.</p><br>
+                <div class="mas">
+                    <a href="#modal-historia">Leer mas</a>
+                </div>
+            </article>
+
+            <img id="img_grande" src="img/vicentG.jpg" alt="Van Gogh">
+            <br><br>
+
+            <div id="Pinturas">
+                <article class="Contenido_gris" id="obra-moon">
+                    <h3>La Noche Estrellada</h3>
+                    <p>La noche estrellada fue pintada por Vincent van Gogh mientras estaba en el asilo...</p><br>
+                    <div class="mas">
+                        <a href="#modal-moon">Leer mas</a><br><br>
+                        <img class="img-pintura" src="img/moon.jpg">
+                    </div>
+                </article>
+
+                <article class="Contenido_gris" id="obra-girasoles">
+                    <h3>Girasoles</h3>
+                    <p>Pintados en Arlés, son una serie que representa la calidez y la amistad del artista...</p><br>
+                    <div class="mas">
+                        <a href="#modal-girasoles">Leer mas</a><br><br>
+                        <img class="img-pintura" src="img/girasoles.jpg">
+                    </div>
+                </article>
+
+                <article class="Contenido_gris" id="obra-cuarto">
+                    <h3>Dormitorio</h3>
+                    <p>Esta obra representa la habitación personal del artista en la famosa Casa Amarilla de Arlés...
+                    </p><br>
+                    <div class="mas">
+                        <a href="#modal-cuarto">Leer mas</a><br><br>
+                        <img class="img-pintura" src="img/cuarto.jpg">
+                    </div>
+                </article>
+
+                <article class="Contenido_gris" id="obra-cafe">
+                    <h3>Terraza</h3>
+                    <p>Muestra la colorida terraza de un café en la Place du Forum en Arlés durante la noche...</p><br>
+                    <div class="mas">
+                        <a href="#modal-cafe">Leer mas</a><br><br>
+                        <img class="img-pintura" src="img/cafe.jpg">
+                    </div>
+                </article>
+
+                <article class="Contenido_gris" id="obra-autoretrato">
+                    <h3>Autorretrato</h3>
+                    <p>En este autorretrato, Van Gogh muestra su determinación a pesar de las dificultades...</p><br>
+                    <div class="mas">
+                        <a href="#modal-autoretrato">Leer mas</a><br><br>
+                        <img class="img-pintura" src="img/VanGoghVendado.jpg">
+                    </div>
+                </article>
+
+                <article class="Contenido_gris" id="obra-almendro">
+                    <h3>Almendro</h3>
+                    <p>Representa el despertar de la naturaleza y el nacimiento de su sobrino...</p><br>
+                    <div class="mas">
+                        <a href="#modal-almendro">Leer mas</a><br><br>
+                        <img class="img-pintura" src="img/almendro.jpg">
+                    </div>
+                </article>
+            </div>
+            <div style="clear:both;"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footer">
+            <p>&copy; LME404L 2026 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
